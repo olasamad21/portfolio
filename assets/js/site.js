@@ -335,7 +335,7 @@
     }
     function start() {
       $$('.reel.started video').forEach(function (o) { if (o !== v) o.pause(); });
-      if (!reel.classList.contains('started')) { v.currentTime = 0; }
+      if (!reel.classList.contains('started')) { v.currentTime = parseFloat(v.dataset.start || 0); }
       reel.classList.add('started');
       v.muted = false; v.play().catch(function () {}); wake();
     }
@@ -405,6 +405,16 @@
       reel.addEventListener('mouseleave', function () { if (!reel.classList.contains('started')) { v.pause(); } });
     }
     syncUI();
+  });
+
+  /* ---------- videos with a start point skip their intro on every loop ---------- */
+  $$('video[data-start]').forEach(function (v) {
+    var st = parseFloat(v.dataset.start) || 0;
+    if (!st || !v.hasAttribute('loop')) return;
+    v.loop = false;
+    var toStart = function () { if (v.currentTime < st - 0.05) v.currentTime = st; };
+    v.addEventListener('play', toStart);
+    v.addEventListener('ended', function () { v.currentTime = st; v.play().catch(function () {}); });
   });
 
   /* ---------- muted autoplay loops when visible ---------- */

@@ -285,7 +285,7 @@ section{ position:relative; }
 /* stage backgrounds for media */
 .stage{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; gap:clamp(10px,2vw,28px); overflow:hidden; }
 .stage.teal{ background:radial-gradient(120% 90% at 50% 110%,#0E4B4F 0%,#0B1A1C 45%,#0C0D10 100%); }
-.stage.violet{ background:radial-gradient(120% 90% at 50% 110%,#3A2D8A 0%,#16122E 45%,#0C0C10 100%); }
+.stage.ocean{ background:radial-gradient(120% 90% at 50% 110%,#0F4A63 0%,#0C1E28 45%,#0C0D10 100%); }
 .stage.coral{ background:radial-gradient(120% 90% at 50% 110%,#7A3218 0%,#2A140C 45%,#0D0B0B 100%); }
 .stage.steel{ background:radial-gradient(120% 90% at 50% 110%,#22324A 0%,#121821 45%,#0C0D10 100%); }
 .stage.olive{ background:radial-gradient(120% 90% at 50% 110%,#2C4A2A 0%,#131C14 45%,#0C0D0C 100%); }
