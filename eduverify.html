@@ -21,13 +21,13 @@
 <link rel="canonical" href="https://olasamad21.github.io/portfolio/eduverify.html">
 <meta name="theme-color" content="#0A0A0C">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22g%22 x1=%220%22 x2=%221%22><stop offset=%220%22 stop-color=%22%23C6FF3A%22/><stop offset=%22.5%22 stop-color=%22%23E6FF9C%22/><stop offset=%221%22 stop-color=%22%23C6FF3A%22/></linearGradient></defs><circle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22url(%23g)%22/><text x=%2250%22 y=%2254%22 font-family=%22Georgia,serif%22 font-style=%22italic%22 font-size=%2258%22 fill=%22%230A0A0C%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22>a</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=c3ac4c5fcb">
-<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-400-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=7038ba0e58">
+<script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('curtain')){d.classList.add('from-nav');sessionStorage.removeItem('curtain');}}catch(e){}})(document.documentElement)</script>
 </head>
 <body class="t-dev">
+<a class="skip" href="#main">Skip to content</a>
 <div class="curtain" aria-hidden="true"><span>EduVerify</span></div>
 <div class="progress" aria-hidden="true"></div>
 
@@ -62,7 +62,7 @@
   </div>
 </nav>
 
-<main>
+<main id="main">
   <section class="hero short">
     <div class="orbs" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div></div>
     <div class="grid-bg" aria-hidden="true"></div>
@@ -71,9 +71,9 @@
         <a class="eyebrow link-u" href="dev-portfolio.html" data-reveal style="--d:.5s">← Software / Case study 01</a>
         <span class="status" data-reveal style="--d:.6s"><span class="pulse"></span>Version 2 · rebuilt Nov 2026</span>
       </div>
-      <h1 data-split style="--d:.55s">Edu<span class="serif accent">Verify</span></h1>
+      <h1>Edu<span class="serif accent">Verify</span></h1>
       <div class="hero-bottom">
-        <p class="hero-lede" data-reveal style="--d:.9s">Attendance that <span style="color:var(--ink)">verifies itself</span>. Students check in from their own phone in about 20 seconds, and the server only records it once their location, face and liveness all check out.</p>
+        <p class="hero-lede">Attendance that <span style="color:var(--ink)">verifies itself</span>. Students check in from their own phone in about 20 seconds, and the server only records it once their location, face and liveness all check out.</p>
         <div class="hero-actions" data-reveal style="--d:1s">
           <a class="btn" href="#walkthrough" data-magnetic=".2">Watch a check-in <span class="arr">→</span></a>
           <a class="btn ghost" href="https://smart-attendance-web-murex.vercel.app/" target="_blank" rel="noopener" data-magnetic=".2">Visit the site <span class="arr">↗</span></a>
@@ -111,12 +111,12 @@
     <div class="wrap split-2">
       <div class="prose" data-reveal>
         <span class="eyebrow">The problem</span>
-        <h3>Signing in for a friend takes <span class="serif">two seconds.</span></h3>
+        <h2>Signing in for a friend takes <span class="serif">two seconds.</span></h2>
         <p>Paper registers get passed around, and most tap-to-sign-in apps only prove that <em>someone</em> pressed a button, not that the right student is actually in the room. Lecturers lose class time and still can't trust the numbers.</p>
       </div>
       <div class="prose" data-reveal style="--d:.1s">
         <span class="eyebrow">The approach</span>
-        <h3>Prove <span class="serif">where</span>, prove <span class="serif">who</span>, and let the server decide.</h3>
+        <h2>Prove <span class="serif">where</span>, prove <span class="serif">who</span>, and let the server decide.</h2>
         <p>A check-in needs three things: a GPS reading inside the classroom, a face that matches, and a liveness check so a photo or video won't pass.</p>
         <p>The phone only submits evidence. The server re-checks everything and writes the record itself, so students can't edit their own attendance.</p>
       </div>
@@ -128,9 +128,9 @@
     <div class="wrap">
       <span class="eyebrow" data-reveal>At a glance</span>
       <div class="stats" data-reveal style="margin-top:28px">
-        <div class="stat"><strong>~<span data-count="20">0</span><small style="font-size:.4em;letter-spacing:0;margin-left:4px">s</small></strong><span>For a student to check in</span></div>
-        <div class="stat"><strong><span data-count="3">0</span></strong><span>Independent checks per student</span></div>
-        <div class="stat"><strong><span data-count="51">0</span></strong><span>Automated tests on the security rules</span></div>
+        <div class="stat"><strong>~<span data-count="20">20</span><small style="font-size:.4em;letter-spacing:0;margin-left:4px">s</small></strong><span>For a student to check in</span></div>
+        <div class="stat"><strong><span data-count="3">3</span></strong><span>Independent checks per student</span></div>
+        <div class="stat"><strong><span data-count="51">51</span></strong><span>Automated tests on the security rules</span></div>
         <div class="stat"><strong>0</strong><span>Face photos stored, only encodings</span></div>
       </div>
     </div>
@@ -149,25 +149,25 @@
       <div class="flow four">
         <div class="flow-step" data-reveal>
           <span class="n">01 · Alert</span>
-          <h4>Class is live</h4>
+          <h3>Class is live</h3>
           <p>The dashboard shows the open session with a countdown, plus your attendance for each course.</p>
           <div class="phone tall" style="aspect-ratio:600/1144"><img src="img/eduverify2/dashboard.webp" alt="Student dashboard with a live session countdown" loading="lazy"></div>
         </div>
         <div class="flow-step" data-reveal style="--d:.08s">
           <span class="n">02 · In the room</span>
-          <h4>Location</h4>
+          <h3>Location</h3>
           <p>The phone samples GPS for a few seconds and keeps the most accurate fix. Here: 14 m from Room 2.</p>
           <div class="phone tall" style="aspect-ratio:600/1144"><img src="img/eduverify2/location.webp" alt="You're in the classroom, 14 metres from Room 2" loading="lazy"></div>
         </div>
         <div class="flow-step" data-reveal style="--d:.16s">
           <span class="n">03 · Really them</span>
-          <h4>Face + liveness</h4>
+          <h3>Face + liveness</h3>
           <p>Blink, then turn your head to a randomly chosen side, so a printed photo or a replayed video fails.</p>
           <div class="phone tall" style="aspect-ratio:600/1144"><img src="img/eduverify2/face-turn.webp" alt="Face scan asking the student to turn their head right" loading="lazy"></div>
         </div>
         <div class="flow-step" data-reveal style="--d:.24s">
           <span class="n">04 · Recorded</span>
-          <h4>Checked in</h4>
+          <h3>Checked in</h3>
           <p>The server confirms it all and awards the marks: 83% face match, 14 m away, +5 marks.</p>
           <div class="phone tall" style="aspect-ratio:600/1144"><img src="img/eduverify2/checked-in.webp" alt="You're checked in: +5 marks, 83% face match, 14 m" loading="lazy"></div>
         </div>
@@ -301,12 +301,12 @@
         <p data-reveal>Trust came first in the rebuild. Polish doesn't matter if attendance can be faked.</p>
       </div>
       <div class="rows">
-        <div class="row" data-reveal><span class="n">Server</span><h4>The server decides</h4><p>The browser only submits evidence: an aligned face crop and a GPS reading. The Python API checks the session window, enrollment, distance and face match, then writes the record in a transaction, so a double tap can't create two.</p></div>
-        <div class="row" data-reveal><span class="n">Identity</span><h4>Authenticated API</h4><p>Every request carries a Firebase ID token. The user's identity comes from that token, never from the request body.</p></div>
-        <div class="row" data-reveal><span class="n">Privacy</span><h4>No photos stored</h4><p>Only face encodings are kept, in a server-only collection that no client can read. Enrollment captures four poses and matches against the best one.</p></div>
-        <div class="row" data-reveal><span class="n">Rules</span><h4>Least privilege, tested</h4><p>Students read only their own data, and lecturers manage only their own courses. The Firestore rules are covered by 51 automated tests.</p></div>
-        <div class="row" data-reveal><span class="n">Location</span><h4>Spoofing gets flagged</h4><p>Readings are judged by their accuracy, and signs of fake-GPS apps or impossible travel between sessions are flagged for the lecturer to review.</p></div>
-        <div class="row" data-reveal><span class="n">Windows</span><h4>Check in and check out</h4><p>Each session has a check-in window at the start and a check-out window near the end, so leaving early doesn't earn full marks.</p></div>
+        <div class="row" data-reveal><span class="n">Server</span><h3>The server decides</h3><p>The browser only submits evidence: an aligned face crop and a GPS reading. The Python API checks the session window, enrollment, distance and face match, then writes the record in a transaction, so a double tap can't create two.</p></div>
+        <div class="row" data-reveal><span class="n">Identity</span><h3>Authenticated API</h3><p>Every request carries a Firebase ID token. The user's identity comes from that token, never from the request body.</p></div>
+        <div class="row" data-reveal><span class="n">Privacy</span><h3>No photos stored</h3><p>Only face encodings are kept, in a server-only collection that no client can read. Enrollment captures four poses and matches against the best one.</p></div>
+        <div class="row" data-reveal><span class="n">Rules</span><h3>Least privilege, tested</h3><p>Students read only their own data, and lecturers manage only their own courses. The Firestore rules are covered by 51 automated tests.</p></div>
+        <div class="row" data-reveal><span class="n">Location</span><h3>Spoofing gets flagged</h3><p>Readings are judged by their accuracy, and signs of fake-GPS apps or impossible travel between sessions are flagged for the lecturer to review.</p></div>
+        <div class="row" data-reveal><span class="n">Windows</span><h3>Check in and check out</h3><p>Each session has a check-in window at the start and a check-out window near the end, so leaving early doesn't earn full marks.</p></div>
       </div>
     </div>
   </section>
@@ -387,7 +387,7 @@
 
         <div class="j-panel">
           <div class="j-detail" data-step="0">
-            <h4>Gathers the evidence</h4>
+            <h3>Gathers the evidence</h3>
             <p>The phone never decides anything. It only collects proof and sends it, signed with the student's Firebase ID token.</p>
             <ul>
               <li style="--i:0">Best GPS fix from a few seconds of readings <b>14 m · ±10 m</b></li>
@@ -396,7 +396,7 @@
             </ul>
           </div>
           <div class="j-detail" data-step="1">
-            <h4>Judges it, check by check</h4>
+            <h3>Judges it, check by check</h3>
             <p>The server re-checks everything itself. Identity comes from the token, never from what the phone claims.</p>
             <ul>
               <li style="--i:0">Token is valid <b>Ajayi</b></li>
@@ -407,7 +407,7 @@
             </ul>
           </div>
           <div class="j-detail" data-step="2">
-            <h4>Records it, once</h4>
+            <h3>Records it, once</h3>
             <p>Only the server can write attendance. One record per student per session, written in a transaction, so a double tap can't count twice.</p>
             <ul>
               <li style="--i:0">Attendance record written <b>+5 marks</b></li>
@@ -416,7 +416,7 @@
             </ul>
           </div>
           <div class="j-detail" data-step="3">
-            <h4>Shows it live</h4>
+            <h3>Shows it live</h3>
             <p>The lecturer's live session is listening for changes, so the check-in appears the moment it's recorded. No refresh needed.</p>
             <ul>
               <li style="--i:0">Ajayi moves to Live check-ins <b>In</b></li>
@@ -463,7 +463,7 @@
     <div class="wrap">
       <span class="eyebrow" data-reveal>Contact</span>
       <h2 data-split style="margin-top:24px">Need something<br><span class="serif accent">built?</span></h2>
-      <p data-reveal>Open to internships and freelance engineering work. I usually reply within a day.</p>
+      <p data-reveal>Taking on app and web projects. I usually reply within a day.</p>
       <div class="cta-actions" data-reveal>
         <a class="btn copy-mail" href="mailto:olasamad21@gmail.com" data-copy="olasamad21@gmail.com" data-magnetic=".2">olasamad21@gmail.com <span class="arr">⧉</span><span class="done">Copied to clipboard ✓</span></a>
         <a class="btn wa" href="https://wa.me/2348139004903?text=Hi%20Abdulsamad%2C%20I%20saw%20your%20portfolio%20and%20I%E2%80%99d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener" data-magnetic=".2"><svg class="wa-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2a9.8 9.8 0 0 0-8.4 14.9L2.3 21.8l4.8-1.3A9.8 9.8 0 1 0 12 2.2zm0 17.8a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 5 5 0 0 0 1 2.6 11.3 11.3 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.2-.2-.4-.3z"/></svg>WhatsApp me <span class="arr">↗</span></a>
@@ -497,6 +497,6 @@
   <span class="lb-count"></span>
 </div>
 
-<script src="assets/js/site.js?v=ee7eced8a7"></script>
+<script src="assets/js/site.js?v=dbbe6f0617"></script>
 </body>
 </html>
