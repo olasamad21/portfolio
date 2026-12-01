@@ -231,6 +231,7 @@ body:not(.t-dev):not(.t-design):not(.t-ugc) .btn::before{ background:var(--grad)
 @keyframes float2{ to{ transform:translate(16%,-12%) scale(.9); } }
 @keyframes float3{ to{ transform:translate(-20%,-14%) scale(1.2); } }
 .cta .orbs .orb{ opacity:.2; }
+.cta .orbs{ -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 38%); mask-image:linear-gradient(to bottom,transparent 0%,#000 38%); }
 
 .status{
   display:inline-flex; align-items:center; gap:10px; padding:8px 14px 8px 12px; border-radius:100px;
