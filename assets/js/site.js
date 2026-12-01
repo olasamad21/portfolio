@@ -505,7 +505,7 @@
   /* ---------- hero project deck: front phone plays, the deck rotates ---------- */
   $$('[data-deck]').forEach(function (deck) {
     var cards = $$('.deck-card', deck), texts = $$('.deck-text', deck), dots = $$('.deck-dots button', deck);
-    var n = cards.length, front = 0, timer = null, visible = false, paused = false;
+    var n = cards.length, front = 0, timer = null, visible = false, paused = false, swiped = false;
     function layout() {
       cards.forEach(function (c, i) {
         var slot = (i - front + n) % n;
@@ -530,11 +530,20 @@
     }
     function go(i) { front = (i + n) % n; layout(); restart(); }
     cards.forEach(function (c, i) {
-      c.addEventListener('click', function (e) { if (i !== front) { e.preventDefault(); go(i); } });
+      c.addEventListener('click', function (e) {
+        if (swiped) { e.preventDefault(); swiped = false; return; }
+        if (i !== front) { e.preventDefault(); go(i); }
+      });
     });
     dots.forEach(function (d, i) { d.addEventListener('click', function () { go(i); }); });
     deck.addEventListener('mouseenter', function () { paused = true; clearTimeout(timer); });
     deck.addEventListener('mouseleave', function () { paused = false; restart(); });
+    var stage = $('.deck-stage', deck), sx = 0, sy = 0;
+    stage.addEventListener('touchstart', function (e) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; swiped = false; }, { passive: true });
+    stage.addEventListener('touchend', function (e) {
+      var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2) { swiped = true; go(front + (dx < 0 ? 1 : -1)); }
+    }, { passive: true });
     layout();
     if ('IntersectionObserver' in window) {
       new IntersectionObserver(function (es) { visible = es[0].isIntersecting; layout(); restart(); }, { threshold: 0.25 }).observe(deck);
@@ -589,7 +598,7 @@
     if (!href || href.charAt(0) === '#' || a.target === '_blank' || a.hasAttribute('download') || /^(mailto:|tel:|https?:)/.test(href)) return;
     if (!/\.html(#.*)?$/.test(href)) return;
     a.addEventListener('click', function (e) {
-      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0 || reduce || !curtain) return;
+      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0 || reduce || !curtain) return;
       e.preventDefault();
       curtain.classList.add('leave');
       try { sessionStorage.setItem('curtain', '1'); } catch (err) {}

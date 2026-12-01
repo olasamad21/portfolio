@@ -906,7 +906,7 @@ section{ position:relative; }
 
 /* ---------- hero project deck: three real recordings ---------- */
 .deck{ position:relative; }
-.deck-stage{ position:relative; height:clamp(420px,58vh,540px); }
+.deck-stage{ position:relative; height:clamp(420px,58vh,540px); touch-action:pan-y; }
 .deck-card{ position:absolute; left:50%; top:0; width:clamp(190px,15.5vw,236px); margin-left:calc(clamp(190px,15.5vw,236px) / -2); display:block;
   transition:transform 1s var(--ease), opacity .8s var(--ease), filter .8s var(--ease); will-change:transform; }
 .deck-card .phone{ width:100%; aspect-ratio:600/1200; transform:none !important; }
