@@ -506,12 +506,14 @@
   $$('[data-deck]').forEach(function (deck) {
     var cards = $$('.deck-card', deck), texts = $$('.deck-text', deck), dots = $$('.deck-dots button', deck);
     var n = cards.length, front = 0, timer = null, visible = false, paused = false, swiped = false;
+    var recTxt = $('.deck-rec-txt', deck), recDefault = recTxt ? recTxt.textContent : '';
     function layout() {
       cards.forEach(function (c, i) {
         var slot = (i - front + n) % n;
         c.setAttribute('data-slot', slot);
         c.setAttribute('tabindex', slot === 0 ? '0' : '-1');
         var v = $('video', c);
+        if (!v) return;
         if (slot === 0 && visible && !reduce) {
           var st = parseFloat(v.dataset.start || 0);
           if (st && v.currentTime < st) {
@@ -522,6 +524,7 @@
         } else { v.pause(); }
       });
       texts.forEach(function (t, i) { t.classList.toggle('on', i === front); });
+      if (recTxt) { recTxt.textContent = cards[front].dataset.rec || recDefault; deck.classList.toggle('is-site', !!cards[front].dataset.rec); }
       dots.forEach(function (d, i) { d.classList.toggle('on', i === front); });
     }
     function restart() {

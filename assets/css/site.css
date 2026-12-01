@@ -913,8 +913,15 @@ section{ position:relative; }
 .deck-card .phone video{ width:100%; height:100%; object-fit:cover; object-position:top; }
 .deck-card[data-slot="0"]{ z-index:3; transform:translate(0,0) rotate(0deg); }
 .deck-card[data-slot="1"]{ z-index:2; transform:translate(46%,7%) rotate(8deg) scale(.84); opacity:.72; filter:saturate(.75) brightness(.82); }
-.deck-card[data-slot="2"]{ z-index:1; transform:translate(-46%,7%) rotate(-8deg) scale(.84); opacity:.72; filter:saturate(.75) brightness(.82); }
-.deck-card[data-slot="1"]:hover,.deck-card[data-slot="2"]:hover{ opacity:.85; filter:none; }
+/* with four cards: slot 1 sits right (next), the last slot sits left (previous), slot 2 waits behind */
+.deck-card[data-slot="2"]{ z-index:0; transform:translate(0,9%) scale(.7); opacity:0; pointer-events:none; }
+.deck-card[data-slot="3"]{ z-index:1; transform:translate(-46%,7%) rotate(-8deg) scale(.84); opacity:.72; filter:saturate(.75) brightness(.82); }
+.deck-card[data-slot="1"]:hover,.deck-card[data-slot="3"]:hover{ opacity:.85; filter:none; }
+/* a website shown on a phone: the tall screenshot scrolls slowly while it is in front */
+.deck-card .scroll-shot img{ width:100%; height:100%; object-fit:cover; object-position:50% 0; }
+.deck-card[data-slot="0"] .scroll-shot img{ animation:siteScroll 22s 1s var(--ease-io) infinite alternate; }
+@keyframes siteScroll{ to{ object-position:50% 100%; } }
+@media (prefers-reduced-motion:reduce){ .deck-card .scroll-shot img{ animation:none; } }
 .deck-card[data-slot="0"] .phone{ box-shadow:0 0 0 1px rgba(255,255,255,.08) inset, 0 50px 90px -28px rgba(0,0,0,.9), 0 0 70px -26px color-mix(in srgb,var(--lime) 55%,transparent); }
 .deck-caption{ position:relative; margin-top:18px; text-align:center; }
 .deck-rec{ display:inline-flex; align-items:center; font-family:var(--mono); font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--soft); }
@@ -1074,3 +1081,5 @@ main > section:not(.hero):not(:first-child){ content-visibility:auto; contain-in
 .web-shot figcaption{ margin-top:16px; color:var(--ink-2); font-size:15px; max-width:52ch; }
 .web-shot figcaption strong{ display:block; color:var(--ink); font-size:18px; font-weight:500; margin-bottom:4px; }
 @media (max-width:760px){ .web-shots{ grid-template-columns:1fr; } }
+
+.deck.is-site .rec-dot{ display:none; }
