@@ -992,3 +992,17 @@ main > section:not(.hero):not(:first-child){ content-visibility:auto; contain-in
 @media (hover:none),(max-width:1020px){
   .orbs .orb,.grad-text,.brand-mark{ animation:none; }
 }
+
+/* hero fits the first screen on short laptops: size by height as well as width */
+@media (min-width:1021px){
+  .hero:has(.hero-grid){ justify-content:center; padding-top:clamp(110px,15vh,124px); padding-bottom:clamp(12px,3vh,32px); }
+  .hero:has(.hero-grid) .hero-top{ margin-bottom:clamp(8px,2vh,18px); }
+  .hero-grid{ align-items:center; }
+  .hero-grid .hero-main h1{ font-size:clamp(48px,min(7.6vw,13vh),96px); }
+  .hero-grid .hero-lede{ margin-top:clamp(12px,2.4vh,32px); }
+  .hero-grid .hero-actions{ margin-top:clamp(14px,2.6vh,28px); }
+  .deck{ --card:clamp(150px,min(15.5vw,calc((100svh - 320px) * .44)),236px); }
+  .deck-stage{ height:clamp(280px,calc(100svh - 320px),540px); }
+  .deck-card{ width:var(--card); margin-left:calc(var(--card) / -2); }
+  .deck-caption{ margin-top:clamp(8px,1.6vh,18px); }
+}
