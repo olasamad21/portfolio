@@ -784,7 +784,7 @@ section{ position:relative; }
 .laptop{ width:84%; transition:transform 1.2s var(--ease); }
 .laptop .lid{ position:relative; padding:clamp(6px,.9vw,12px); border-radius:clamp(10px,1.4vw,18px) clamp(10px,1.4vw,18px) 0 0; background:#1A1B1F; box-shadow:0 0 0 1px rgba(255,255,255,.1) inset, 0 50px 90px -30px rgba(0,0,0,.85); }
 .laptop .lid::before{ content:""; position:absolute; top:clamp(2px,.35vw,5px); left:50%; width:6px; height:6px; margin-left:-3px; border-radius:50%; background:#2C2E34; }
-.laptop .lid img{ display:block; width:100%; aspect-ratio:16/10; object-fit:cover; object-position:top; border-radius:4px; }
+.laptop .lid img{ display:block; width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; object-position:top; border-radius:4px; }
 .laptop .base{ height:clamp(10px,1.3vw,16px); width:112%; margin-left:-6%; border-radius:0 0 14px 14px; background:linear-gradient(#34363C,#16171A); box-shadow:0 20px 30px -14px rgba(0,0,0,.8); position:relative; }
 .laptop .base::before{ content:""; position:absolute; top:0; left:50%; width:16%; height:40%; margin-left:-8%; border-radius:0 0 8px 8px; background:#22242A; }
 .duo .phone{ position:absolute; right:clamp(8px,3vw,40px); bottom:clamp(24px,4vw,56px); width:clamp(110px,20%,210px); z-index:2; transform:rotate(4deg); transition:transform 1.2s var(--ease); }
@@ -1008,3 +1008,69 @@ main > section:not(.hero):not(:first-child){ content-visibility:auto; contain-in
   .deck-card{ width:var(--card); margin-left:calc(var(--card) / -2); }
   .deck-caption{ margin-top:clamp(8px,1.6vh,18px); }
 }
+
+/* ---------- sub-page hero visuals (desktop): Software archive, Design cards, Content reels ---------- */
+.hero-visual{ display:none; }
+@media (min-width:1021px){
+  .hero.short:has(.hero-split){ min-height:min(100svh,940px); display:flex; flex-direction:column; justify-content:center; padding:clamp(110px,15vh,140px) 0 clamp(24px,4vh,56px); }
+  .hero-split{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); gap:clamp(28px,3.5vw,64px); align-items:center; }
+  .hero.short .hero-split h1{ font-size:clamp(44px,min(5.4vw,10.5vh),92px); }
+  .hero-split .hero-bottom{ grid-template-columns:1fr; gap:clamp(18px,3vh,28px); margin-top:clamp(18px,3.5vh,36px); }
+  .hero-split .hero-actions{ justify-content:flex-start; }
+  /* the visual rises beside the status pill and takes the height it frees */
+  .hero-visual{ display:block; position:relative; height:clamp(400px,calc(100svh - 180px),700px); margin-top:-75px; }
+
+  .hv-card,.hv-float,.hv-device,.hv-reel{ position:absolute; display:block; transform:rotate(var(--r,0deg)); transition:transform .6s var(--ease), box-shadow .6s var(--ease), filter .6s var(--ease); }
+  .hv-card,.hv-float,.hv-reel{ border-radius:18px; overflow:hidden; border:1px solid rgba(255,255,255,.12); background:#0E0E11; box-shadow:0 30px 60px -22px rgba(0,0,0,.85); }
+  .hv-card img,.hv-float img,.hv-reel video{ width:100%; height:100%; object-fit:cover; object-position:top; display:block; }
+  .hv-card:hover,.hv-float:hover,.hv-device:hover,a.hv-reel:hover{ transform:translateY(-8px) rotate(0deg); z-index:6; }
+  .hv-tag{ position:absolute; left:10px; bottom:10px; padding:5px 10px; border-radius:100px; background:rgba(10,10,12,.74); border:1px solid var(--line-2); font-size:12px; line-height:1.2; color:var(--ink); }
+  .hv-chip{ position:absolute; z-index:5; display:flex; gap:6px; padding:6px; border-radius:100px; background:rgba(20,20,24,.82); border:1px solid var(--line-2); box-shadow:0 18px 40px -18px rgba(0,0,0,.8); }
+  .hv-chip span{ font-size:12px; padding:6px 11px; border-radius:100px; border:1px solid var(--line); color:var(--ink-2); white-space:nowrap; }
+  .hv-chip span:last-child{ border-color:color-mix(in srgb,var(--lime) 45%,transparent); color:var(--lime); }
+
+  /* Software: real app screens scattered over a faded word */
+  .hv-word{ position:absolute; left:-6%; top:50%; transform:translateY(-50%); font-size:clamp(110px,12vw,220px); font-weight:600; letter-spacing:-.05em; line-height:1; color:rgba(243,241,236,.05); white-space:nowrap; pointer-events:none; user-select:none; }
+  .hv-archive .hv-card{ height:62%; aspect-ratio:600/1180; }
+  .hv-archive .a1{ left:2%; top:0; z-index:2; }
+  .hv-archive .a2{ left:34%; top:12%; z-index:3; }
+  .hv-archive .a3{ right:0; top:2%; z-index:1; }
+  .hv-archive .hv-wide{ height:40%; aspect-ratio:16/10; left:14%; bottom:0; z-index:4; }
+
+  /* Design: a hi-fi screen with the rest of the process around it */
+  .hv-device{ filter:drop-shadow(0 30px 34px rgba(0,0,0,.6)); }
+  .hv-device img{ height:100%; width:auto; display:block; }
+  .hv-cards .d-main{ height:88%; left:30%; top:5%; z-index:2; }
+  .hv-cards .d-side{ height:64%; right:0; top:20%; z-index:1; }
+  .hv-cards .d-air{ height:29%; aspect-ratio:720/381; left:0; top:4%; z-index:3; }
+  .hv-cards .d-persona{ height:33%; aspect-ratio:720/540; left:3%; bottom:6%; z-index:3; }
+  .hv-cards .d-steps{ right:0; bottom:2%; }
+
+  /* Content: vertical reels, playing */
+  .hv-reel{ height:80%; aspect-ratio:9/16; }
+  .hv-reels .r1{ left:2%; top:2%; z-index:2; }
+  .hv-reels .r2{ left:36%; top:12%; z-index:3; }
+  .hv-reels .r3{ right:0; top:0; height:66%; z-index:1; background:linear-gradient(160deg,#1B1B20,#0C0C0F); border-style:dashed; }
+  .hv-reel-cap{ position:absolute; left:0; right:0; bottom:0; padding:30px 14px 14px; background:linear-gradient(transparent,rgba(0,0,0,.78)); font-size:12.5px; color:var(--ink-2); }
+  .hv-reel-cap b{ display:block; font-size:15px; font-weight:500; color:var(--ink); }
+  .hv-reels .soon .hv-reel-cap{ background:none; top:0; bottom:auto; padding:18px 16px; }
+  .hv-archive .a3 .hv-tag{ left:auto; right:10px; }
+  .hv-reels .r-steps{ left:6%; bottom:0; }
+}
+
+/* ---------- Aromé by J: warm stage, laptop and phone inside a work card ---------- */
+.stage.sand{ background:radial-gradient(120% 90% at 50% 110%,#5A4632 0%,#241B14 45%,#0D0C0B 100%); }
+.work-media .duo-card{ position:relative; width:78%; max-width:760px; padding:0; }
+.work-media .duo-card .laptop{ width:86%; }
+.work-media .duo-card .phone{ right:0; bottom:-4%; width:22%; aspect-ratio:600/1298; }
+.work-media .duo-card .phone img{ width:100%; height:100%; object-fit:cover; object-position:top; }
+
+/* ---------- website screenshots in browser frames (client case study) ---------- */
+.web-shots{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(20px,3vw,40px); }
+.web-shot{ margin:0; }
+.web-shot .lid{ padding:clamp(6px,.8vw,10px); border-radius:14px; background:#1A1B1F; box-shadow:0 0 0 1px rgba(255,255,255,.1) inset, 0 40px 70px -30px rgba(0,0,0,.85); cursor:pointer; transition:transform .6s var(--ease); }
+.web-shot .lid:hover{ transform:translateY(-4px); }
+.web-shot .lid img{ display:block; width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; object-position:top; border-radius:6px; }
+.web-shot figcaption{ margin-top:16px; color:var(--ink-2); font-size:15px; max-width:52ch; }
+.web-shot figcaption strong{ display:block; color:var(--ink); font-size:18px; font-weight:500; margin-bottom:4px; }
+@media (max-width:760px){ .web-shots{ grid-template-columns:1fr; } }

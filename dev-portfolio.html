@@ -23,7 +23,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22g%22 x1=%220%22 x2=%221%22><stop offset=%220%22 stop-color=%22%23C6FF3A%22/><stop offset=%22.5%22 stop-color=%22%23E6FF9C%22/><stop offset=%221%22 stop-color=%22%23C6FF3A%22/></linearGradient></defs><circle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22url(%23g)%22/><text x=%2250%22 y=%2254%22 font-family=%22Georgia,serif%22 font-style=%22italic%22 font-size=%2258%22 fill=%22%230A0A0C%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22>a</text></svg>">
 <link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/instrument-serif-400-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=8d1d07e686">
+<link rel="stylesheet" href="assets/css/site.css?v=5286718e83">
 <script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('curtain')){d.classList.add('from-nav');sessionStorage.removeItem('curtain');}}catch(e){}})(document.documentElement)</script>
 </head>
 <body class="t-dev">
@@ -69,12 +69,23 @@
       <div class="hero-top">
         <span class="status" data-reveal style="--d:.6s"><span class="pulse"></span>Taking on app and web projects</span>
       </div>
-      <h1>Software that<br><span class="serif accent">actually ships.</span></h1>
-      <div class="hero-bottom">
-        <p class="hero-lede">I build full-stack apps, ML tools and dashboards, and I spent six months on production systems at NITDA. I'm finishing a Software Engineering degree at Lead City University.</p>
-        <div class="hero-actions" data-reveal style="--d:1s">
-          <a class="btn" href="#projects" data-magnetic=".2">See projects <span class="arr">→</span></a>
-          <a class="btn ghost" href="https://github.com/olasamad21" target="_blank" rel="noopener" data-magnetic=".2">GitHub <span class="arr">↗</span></a>
+      <div class="hero-split">
+        <div class="hero-copy">
+          <h1>Software that<br><span class="serif accent">actually ships.</span></h1>
+          <div class="hero-bottom">
+            <p class="hero-lede">I build full-stack apps, ML tools and dashboards, and I spent six months on production systems at NITDA. I'm finishing a Software Engineering degree at Lead City University.</p>
+            <div class="hero-actions" data-reveal style="--d:1s">
+              <a class="btn" href="#projects" data-magnetic=".2">See projects <span class="arr">→</span></a>
+              <a class="btn ghost" href="https://github.com/olasamad21" target="_blank" rel="noopener" data-magnetic=".2">GitHub <span class="arr">↗</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual hv-archive">
+          <span class="hv-word" aria-hidden="true">Shipped</span>
+          <a class="hv-card a1" href="eduverify.html" style="--r:-7deg"><img loading="lazy" decoding="async" src="img/eduverify2/dashboard.webp" alt="EduVerify student dashboard" width="600" height="1144"><span class="hv-tag">EduVerify</span></a>
+          <a class="hv-card a2" href="campus-navigator.html" style="--r:3deg"><img loading="lazy" decoding="async" src="img/campus/navigate.webp" alt="Campus Navigator turn-by-turn screen" width="600" height="1244"><span class="hv-tag">Campus Navigator</span></a>
+          <a class="hv-card a3" href="gradual.html" style="--r:8deg"><img loading="lazy" decoding="async" src="img/gradual/card-websocket.webp" alt="Gradual word card for WebSocket" width="600" height="1234"><span class="hv-tag">Gradual</span></a>
+          <a class="hv-card hv-wide a4" href="aromebyj.html" style="--r:-4deg"><img loading="lazy" decoding="async" src="img/arome/home.webp" alt="Aromé by J client website, home page" width="1200" height="750"><span class="hv-tag">Aromé by J · client site</span></a>
         </div>
       </div>
     </div>
@@ -107,6 +118,26 @@
               <p>Smart attendance where the server decides: GPS best-fix sampling, face recognition with blink and head-turn liveness, tested Firestore rules, CSV/PDF reports and an installable app. Rebuilt in seven phases.</p>
             </div>
             <div class="tags"><span class="tag dev">Next.js</span><span class="tag">FastAPI</span><span class="tag">DeepFace</span><span class="tag">Firebase</span></div>
+          </div>
+        </a>
+
+        <!-- Aromé by J: client website -->
+        <a class="work wide" href="aromebyj.html" data-reveal>
+          <div class="work-media" data-cursor="View case" data-tilt>
+            <div class="inner stage sand">
+              <div class="duo duo-card">
+                <div class="laptop"><div class="lid"><img src="img/arome/home.webp" alt="Aromé by J home page: linen menswear made in Abuja" width="1200" height="750" loading="lazy"></div><div class="base"></div></div>
+                <div class="phone"><img src="img/arome/mobile-home.webp" alt="Aromé by J home page on a phone" width="600" height="1298" loading="lazy"></div>
+              </div>
+            </div>
+            <span class="ph-chip">Live client website</span>
+          </div>
+          <div class="work-meta">
+            <div>
+              <h3>Aromé by J <span class="arr">↗</span></h3>
+              <p>A two-page website for an Abuja fashion and fragrance brand, built from their own Instagram. Customers order on WhatsApp.</p>
+            </div>
+            <div class="tags"><span class="tag dev">Client</span><span class="tag">Web</span><span class="tag">WhatsApp ordering</span></div>
           </div>
         </a>
 
