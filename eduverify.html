@@ -23,7 +23,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><defs><linearGradient id=%22g%22 x1=%220%22 x2=%221%22><stop offset=%220%22 stop-color=%22%23C6FF3A%22/><stop offset=%22.5%22 stop-color=%22%23E6FF9C%22/><stop offset=%221%22 stop-color=%22%23C6FF3A%22/></linearGradient></defs><circle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22url(%23g)%22/><text x=%2250%22 y=%2254%22 font-family=%22Georgia,serif%22 font-style=%22italic%22 font-size=%2258%22 fill=%22%230A0A0C%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22>a</text></svg>">
 <link rel="preload" href="assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/instrument-serif-400-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=7038ba0e58">
+<link rel="stylesheet" href="assets/css/site.css?v=399ae892a2">
 <script>(function(d){d.classList.add('js');try{if(sessionStorage.getItem('curtain')){d.classList.add('from-nav');sessionStorage.removeItem('curtain');}}catch(e){}})(document.documentElement)</script>
 </head>
 <body class="t-dev">
@@ -64,8 +64,6 @@
 
 <main id="main">
   <section class="hero short">
-    <div class="orbs" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div></div>
-    <div class="grid-bg" aria-hidden="true"></div>
     <div class="wrap">
       <div class="hero-top">
         <a class="eyebrow link-u" href="dev-portfolio.html" data-reveal style="--d:.5s">← Software / Case study 01</a>
@@ -110,12 +108,10 @@
   <section class="sec">
     <div class="wrap split-2">
       <div class="prose" data-reveal>
-        <span class="eyebrow">The problem</span>
         <h2>Signing in for a friend takes <span class="serif">two seconds.</span></h2>
         <p>Paper registers get passed around, and most tap-to-sign-in apps only prove that <em>someone</em> pressed a button, not that the right student is actually in the room. Lecturers lose class time and still can't trust the numbers.</p>
       </div>
       <div class="prose" data-reveal style="--d:.1s">
-        <span class="eyebrow">The approach</span>
         <h2>Prove <span class="serif">where</span>, prove <span class="serif">who</span>, and let the server decide.</h2>
         <p>A check-in needs three things: a GPS reading inside the classroom, a face that matches, and a liveness check so a photo or video won't pass.</p>
         <p>The phone only submits evidence. The server re-checks everything and writes the record itself, so students can't edit their own attendance.</p>
@@ -126,7 +122,6 @@
   <!-- Numbers -->
   <section class="sec" style="padding-top:0">
     <div class="wrap">
-      <span class="eyebrow" data-reveal>At a glance</span>
       <div class="stats" data-reveal style="margin-top:28px">
         <div class="stat"><strong>~<span data-count="20">20</span><small style="font-size:.4em;letter-spacing:0;margin-left:4px">s</small></strong><span>For a student to check in</span></div>
         <div class="stat"><strong><span data-count="3">3</span></strong><span>Independent checks per student</span></div>
@@ -141,8 +136,7 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="eyebrow" data-reveal>How a check-in works</span>
-          <h2 data-split>Three checks,<br><span class="serif">one tap</span></h2>
+          <h2>Three checks,<br><span class="serif">one tap</span></h2>
         </div>
         <p data-reveal>A real check-in from my phone: course CSC411, Room 2.</p>
       </div>
@@ -179,7 +173,6 @@
   <section class="sec" id="walkthrough" style="padding-top:0">
     <div class="wrap split-2" style="align-items:center">
       <div class="prose" data-reveal>
-        <span class="eyebrow">Walkthrough</span>
         <h3>A full check-in in <span class="serif">29 seconds.</span></h3>
         <p>From the live session on the dashboard to the location check, the blink and head turn, the server's verdict, and the dashboard updating: attendance goes from 33% to 40%.</p>
         <p style="color:var(--soft);font-size:15px">Recorded on my phone. Browser pop-ups and the address bar are trimmed out.</p>
@@ -202,8 +195,7 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="eyebrow" data-reveal>For lecturers</span>
-          <h2 data-split>How a lecturer<br><span class="serif">sets up a class</span></h2>
+          <h2>How a lecturer<br><span class="serif">sets up a class</span></h2>
         </div>
         <p data-reveal>Once, at the start of term, then a few taps before each class. Scroll through the six steps.</p>
       </div>
@@ -268,8 +260,7 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="eyebrow" data-reveal>During class</span>
-          <h2 data-split>Watch the room <span class="serif">fill up</span></h2>
+          <h2>Watch the room <span class="serif">fill up</span></h2>
         </div>
         <p data-reveal>Tap any screen to see all six lecturer views.</p>
       </div>
@@ -295,8 +286,7 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="eyebrow" data-reveal>Security</span>
-          <h2 data-split>Built so it <span class="serif">can't be gamed</span></h2>
+          <h2>Built so it <span class="serif">can't be gamed</span></h2>
         </div>
         <p data-reveal>Trust came first in the rebuild. Polish doesn't matter if attendance can be faked.</p>
       </div>
@@ -316,8 +306,7 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="eyebrow" data-reveal>From v1 to v2</span>
-          <h2 data-split>Built it, then <span class="serif">rebuilt it</span></h2>
+          <h2>Built it, then <span class="serif">rebuilt it</span></h2>
         </div>
         <p data-reveal>Drag the handles to compare the first version with today's. The rebuild ran in seven phases.</p>
       </div>
@@ -358,8 +347,7 @@
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="eyebrow" data-reveal>Architecture</span>
-          <h2 data-split>Follow <span class="serif">one</span> check-in</h2>
+          <h2>Follow <span class="serif">one</span> check-in</h2>
         </div>
         <p data-reveal>What happens in the few seconds after a student taps Check in. The phone gathers evidence, the server judges it, and the lecturer sees the result live.</p>
       </div>
@@ -448,7 +436,6 @@
   <!-- Next -->
   <section class="sec" style="padding-top:0">
     <div class="wrap">
-      <span class="eyebrow" data-reveal>Keep exploring</span>
       <div class="next-page" style="margin-top:28px">
         <a class="np" href="campus-navigator.html" style="--c:var(--lime)" data-reveal><small>Case study 02</small><h3>Campus Navigator <span>→</span></h3></a>
         <a class="np" href="gradual.html" style="--c:var(--lime);--d:.1s" data-reveal><small>Case study 03</small><h3>Gradual <span>→</span></h3></a>
@@ -459,10 +446,8 @@
 
 <footer id="contact">
   <section class="cta">
-    <div class="orbs" aria-hidden="true"><div class="orb o1"></div><div class="orb o3"></div></div>
     <div class="wrap">
-      <span class="eyebrow" data-reveal>Contact</span>
-      <h2 data-split style="margin-top:24px">Need something<br><span class="serif accent">built?</span></h2>
+      <h2 style="margin-top:24px">Need something<br><span class="serif accent">built?</span></h2>
       <p data-reveal>Taking on app and web projects. I usually reply within a day.</p>
       <div class="cta-actions" data-reveal>
         <a class="btn copy-mail" href="mailto:olasamad21@gmail.com" data-copy="olasamad21@gmail.com" data-magnetic=".2">olasamad21@gmail.com <span class="arr">⧉</span><span class="done">Copied to clipboard ✓</span></a>
@@ -497,6 +482,6 @@
   <span class="lb-count"></span>
 </div>
 
-<script src="assets/js/site.js?v=dbbe6f0617"></script>
+<script src="assets/js/site.js?v=7d7ad81a96"></script>
 </body>
 </html>

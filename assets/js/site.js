@@ -593,7 +593,7 @@
     var offIO = new IntersectionObserver(function (es) {
       es.forEach(function (e) { e.target.classList.toggle('is-off', !e.isIntersecting); });
     });
-    $$('.marquee,.orbs,.work-media,.map,.eg,.soon-ring,.lfc,.journey,.status').forEach(function (el) { offIO.observe(el); });
+    $$('.work-media,.map,.eg,.soon-ring,.lfc,.journey,.status').forEach(function (el) { offIO.observe(el); });
   }
 
   /* ---------- year ---------- */
