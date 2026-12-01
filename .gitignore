@@ -3,3 +3,8 @@ design-kit/
 .claude/
 CLAUDE.md
 .impeccable/
+.agents/
+skills-lock.json
+audit/
+PRODUCT.md
+DESIGN.md
