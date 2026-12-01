@@ -1001,8 +1001,10 @@ main > section:not(.hero):not(:first-child){ content-visibility:auto; contain-in
   .hero-grid .hero-main h1{ font-size:clamp(48px,min(7.6vw,13vh),96px); }
   .hero-grid .hero-lede{ margin-top:clamp(12px,2.4vh,32px); }
   .hero-grid .hero-actions{ margin-top:clamp(14px,2.6vh,28px); }
-  .deck{ --card:clamp(150px,min(15.5vw,calc((100svh - 320px) * .44)),236px); }
-  .deck-stage{ height:clamp(280px,calc(100svh - 320px),540px); }
+  /* the deck rises beside the status pill and takes the height it frees */
+  .hero-grid .deck{ margin-top:calc(-1 * (47px + clamp(8px,2vh,18px))); }
+  .deck{ --stage:clamp(300px,calc(100svh - 285px),620px); --card:clamp(150px,min(19vw,calc((var(--stage) - 12px) / 2.02)),290px); }
+  .deck-stage{ height:var(--stage); }
   .deck-card{ width:var(--card); margin-left:calc(var(--card) / -2); }
   .deck-caption{ margin-top:clamp(8px,1.6vh,18px); }
 }
